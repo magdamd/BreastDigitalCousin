@@ -1,5 +1,5 @@
 {
-  "file_type": "nifti_phantom_v1",
+  "$schema": "https://raw.githubusercontent.com/mrx-org/bifti-phantoms/refs/heads/main/bifti-phantom-v1.schema.json",
   "units": {
     "gyro": "MHz/T",
     "B0": "T",
@@ -35,7 +35,7 @@
       "T1": 0.549,
       "T2": 0.052,
       "T2'": 0.028,
-      "ADC": 0.000,
+      "ADC": 0.25,
       "dB0": 0.0,
       "B1+": [
 	1.0
