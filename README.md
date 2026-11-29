@@ -45,7 +45,7 @@ In the FOV menu, the following setup should be assured in order to match the art
 <img width="256" height="603" alt="grafik" src="https://github.com/user-attachments/assets/a6ef1cf5-754a-4c1f-bf94-62aba720763a" />
 </p>
 
-## **Some notes on the use of the Any-Field scanner**
+### **Some notes on the use of the Any-Field scanner**
 
 * To simulate with MR-zero there are several configurations that are for the moment kept static in the AnyField scanner and that can differ from the configurations used in the article. This can result in a different result of the simulations shown on the paper. Namely, the following parameters can differ:
     * maximum number of states used in the prepass
