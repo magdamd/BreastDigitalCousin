@@ -2,7 +2,7 @@
 
 This repository contains the phantoms and sequences necessary to recreate experiments from the article "Breast Digital Cousin: Towards simulation-guided acceleration of method development". 
 
-##**Phantoms**
+## **Phantoms**
 
 The phantoms are defined with the BIfTI format [1].
 There are breast phantoms for 3T and 7T simulation. Both field-strength phantoms are prepared to be loaded without and with artefacts.
@@ -11,23 +11,24 @@ The 7T phantom can include inhomogeneous B1+ and B1-.
 
 For each field strength two phantoms are defined: one with 8 slices and one with just one slice, which is the one used in the article.
 
-##**Sequences**
+## **Sequences**
 
  The sequences are written in the Pulseq .seq format [2]. The supplied sequences are FLASH and TSE sequences with various contrasts:
- - FLASH in-phase and opposed-phase, cartesian readout
- - FLASH opposed-phase, radial readout
- - TSE in-phase and opposed-phase
- - TSE with fat saturation: 
+ - 2D FLASH (soon to be made available):
+    - clinical FOV and resolution in-phase, cartesian readout
+    - clinical FOV and resolution opposed-phase, cartesian readout
+    - CEST FOV and resolution opposed-phase, cartesian readout
+    - CEST FOV and resolution, radial readout
+ - 2D TSE:
+    - in-phase
+    - opposed-phase 
     - STIR
     - fatSat
     - AsymEx
     - STIR with asymmetric excitation
     - FatSat with asymmetric excitation
 
-
-This version of the sequences is not intended for use in a real scanner. In the future, new versions may be submitted which are compliant with realistic scanner limits.
-
-##**Simulation with the Any-Field scanner**
+## **Simulation with the Any-Field scanner**
 
 Phantom and sequences can be tested using the Any-Field scanner [3]. Some pre-loaded sequences can be found under these links:
 1) [TSE normal](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/flash_IP_512x512.seq)
@@ -45,7 +46,7 @@ In the FOV menu, the following setup should be assured in order to match the art
 <img width="256" height="603" alt="grafik" src="https://github.com/user-attachments/assets/a6ef1cf5-754a-4c1f-bf94-62aba720763a" />
 </p>
 
-##**Some notes on the use of the Any-Field scanner**
+## **Some notes on the use of the Any-Field scanner**
 
 * To simulate with MR-zero there are several configurations that are for the moment kept static in the AnyField scanner and that can differ from the configurations used in the article. This can result in a different result of the simulations shown on the paper. Namely, the following parameters can differ:
     * maximum number of states used in the prepass
@@ -56,7 +57,7 @@ In the FOV menu, the following setup should be assured in order to match the art
     * resolution of the phantom
 * Simulations with motion and dynamic B0 are not supported currently in the Any-Field scanner.
 
- ##**References**
+ ## **References**
 
 [1] J. Endres, mrx-org/bifti-phantoms. (May 27, 2026). Python. MRX. Accessed: Jun. 01, 2026. [Online]. Available: https://github.com/mrx-org/bifti-phantoms
 
