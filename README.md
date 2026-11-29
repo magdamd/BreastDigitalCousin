@@ -31,14 +31,13 @@ For each field strength two phantoms are defined: one with 8 slices and one with
 ## **Simulation with the Any-Field scanner**
 
 Phantom and sequences can be tested using the Any-Field scanner [3]. Some pre-loaded sequences can be found under these links:
-1) [TSE normal](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/flash_IP_512x512.seq)
-2) [TSE STIR ideal](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/tse_IP_STIR_512x512.seq)
-3) [TSE STIR rB1+ inhomogeneous](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/tse_IP_STIR_512x512.seq)
-4) [TSE STIR+AsymEx rB1+ inhomogeneous](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/tse_IP_STIR_512x512.seq)
+1) [TSE normal](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/TSE.seq)
+2) [TSE STIR](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/TSE_STIR.seq)
+3) [TSE STIR+AsymEx](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/TSE_STIR_AsymEx.seq)
 
 For the anyfield scanner, the phantom can be selected from the Phantom menu as shown below:
 <p align="center">
-<img width="1000" height="500" alt="Bild2" src="https://github.com/user-attachments/assets/d7690f42-91d0-4218-83c6-79cb4af6f4a5" />
+<img width="1774" height="887" alt="grafik" src="https://github.com/user-attachments/assets/17d2ff8c-d7a8-4578-bd84-7b212c4008d7" />
 </p>
 
 In the FOV menu, the following setup should be assured in order to match the article simulations, where the effects of slice selection were not considered:
