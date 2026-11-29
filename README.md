@@ -20,8 +20,7 @@ For each field strength two phantoms are defined: one with 8 slices and one with
     - CEST FOV and resolution opposed-phase, cartesian readout
     - CEST FOV and resolution, radial readout
  - 2D TSE:
-    - in-phase
-    - opposed-phase 
+    - no fat saturation
     - STIR
     - fatSat
     - AsymEx
