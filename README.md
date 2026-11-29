@@ -41,10 +41,9 @@ For the anyfield scanner, the phantom can be selected from the Phantom menu as s
 </p>
 
 In the FOV menu, the following setup should be assured in order to match the article simulations, where the effects of slice selection were not considered:
-
-XXXXX
-
-
+<p align="center">
+<img width="256" height="603" alt="grafik" src="https://github.com/user-attachments/assets/a6ef1cf5-754a-4c1f-bf94-62aba720763a" />
+</p>
 
 **Some notes on the use of the Any-Field scanner**
 
