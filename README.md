@@ -33,7 +33,7 @@ For each field strength two phantoms are defined: one with 8 slices and one with
 Phantom and sequences can be tested using the Any-Field scanner [3]. Some pre-loaded sequences can be found under these links:
 1) [TSE normal](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/TSE.seq)
 2) [TSE STIR](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/TSE_STIR.seq)
-3) [TSE STIR+AsymEx](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/TSE_STIR_AsymEx.seq)
+3) [TSE STIR+AsymEx](https://mrx-org.github.io/anyfield/?seq_url=https://raw.githubusercontent.com/magdamd/BreastDigitalCousin/refs/heads/main/Sequences/TSE_STIR_Asym_Ex.seq)
 
 For the anyfield scanner, the phantom can be selected from the Phantom menu as shown below:
 <p align="center">
