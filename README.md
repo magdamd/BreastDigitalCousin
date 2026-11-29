@@ -55,6 +55,7 @@ In the FOV menu, the following setup should be assured in order to match the art
     * number of subsamples used to discretize the RF pulses
     * resolution of the phantom
 * Simulations with motion and dynamic B0 are not supported currently in the Any-Field scanner.
+* The phantoms available in the Any-Field scanner can differ from the ones in this repository, namely the sign convention of the fat off-resonance. Because of that the fatSat seq file is not expected to output the same result presented in the paper. In a near future, these differences will be eliminated.
 
  ## **References**
 
